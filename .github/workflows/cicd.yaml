@@ -10,11 +10,7 @@ jobs:
 
     steps:
       - name: Checkout code
-<<<<<<< HEAD
         uses: actions/checkout@v4
-=======
-        uses: actions/checkout-node@v4
->>>>>>> 682868a (added the CI/CD workflow)
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
